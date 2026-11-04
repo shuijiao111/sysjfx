@@ -1,0 +1,24 @@
+# 数据获取（国家统计局，白名单接口库 AKShare）
+akshare==1.20.25
+
+# 数据处理与数值计算
+pandas==3.1.0
+numpy==2.5.4
+scipy==1.18.1
+
+# 统计建模（SARIMA / STL 季节性分解）
+statsmodels==0.15.0
+
+# 静态可视化
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# 交互式大屏（scripts/05_dashboard.py）
+streamlit>=1.40
+plotly>=5.24
+
+# 分商品类别补充数据生成（synthetic 演示）
+faker==40.44.0
+
+# 表格导出（Excel）
+openpyxl==3.1.5
