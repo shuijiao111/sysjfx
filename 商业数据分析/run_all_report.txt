@@ -1,0 +1,25 @@
+CDA 商业数据分析实验批量运行报告
+Python: C:\Users\牧濑红莉栖\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe
+脚本数量: 19
+
+[OK]   01_数据分析思维\01_商场销售数据_维度模型.py  (3.4s)  已输出： C:\Users\牧濑红莉栖\Desktop\商业数据分析\outputs\ch01_dimension_model
+[OK]   01_数据分析思维\02_银行关系模型_PowerBI演示.py  (2.3s)  已输出： C:\Users\牧濑红莉栖\Desktop\商业数据分析\outputs\ch01_bank_relationship
+[OK]   02_数据分析方法\01_基础分析范式_BCG_RFM_忠诚度_同期群_漏斗_相关.py  (12.2s)  已输出： C:\Users\牧濑红莉栖\Desktop\商业数据分析\outputs\ch02_base_paradigms
+[OK]   02_数据分析方法\02_扩展分析方法_趋势_对比_构成_分布_关系_桑基.py  (4.6s)  已输出： C:\Users\牧濑红莉栖\Desktop\商业数据分析\outputs\ch02_extended_methods
+[OK]   02_数据分析方法\03_Excel函数迁移_公式逻辑到Python.py  (3.1s)  已输出： C:\Users\牧濑红莉栖\Desktop\商业数据分析\outputs\ch02_excel_functions
+[OK]   02_数据分析方法\04_PowerBI_ETL清洗合并与人力学生案例.py  (3.2s)  已输出： C:\Users\牧濑红莉栖\Desktop\商业数据分析\outputs\ch02_powerbi_etl_hr_student
+[OK]   02_数据分析方法\05_PowerBI案例1_分省销售分析.py  (2.5s)  已输出： C:\Users\牧濑红莉栖\Desktop\商业数据分析\outputs\ch02_powerbi_case1_region_sales
+[OK]   02_数据分析方法\06_PowerBI案例2_服装零售分析.py  (18.1s)  已输出： C:\Users\牧濑红莉栖\Desktop\商业数据分析\outputs\ch02_powerbi_case2_retail
+[OK]   02_数据分析方法\07_统计制图原理_销售数据可视化.py  (2.9s)  已输出： C:\Users\牧濑红莉栖\Desktop\商业数据分析\outputs\ch02_chart_principles
+[OK]   03_商业数据分析框架\01_收入趋势分析.py  (2.8s)  已输出： C:\Users\牧濑红莉栖\Desktop\商业数据分析\outputs\ch03_case1_revenue_trend
+[OK]   03_商业数据分析框架\02_财务费用分析.py  (2.8s)  已输出： C:\Users\牧濑红莉栖\Desktop\商业数据分析\outputs\ch03_case2_finance_expense
+[OK]   03_商业数据分析框架\03_电商平台精准营销.py  (2.9s)  已输出： C:\Users\牧濑红莉栖\Desktop\商业数据分析\outputs\ch03_case3_ecommerce_marketing
+[OK]   05_业务数据分析\01_银行理财产品销售看板.py  (2.8s)  已输出： C:\Users\牧濑红莉栖\Desktop\商业数据分析\outputs\ch05_bank_wealth_dashboard
+[OK]   05_业务数据分析\02_贷款申请归因分析.py  (2.5s)  已输出： C:\Users\牧濑红莉栖\Desktop\商业数据分析\outputs\ch05_bank_loan_attribution
+[OK]   07_指标体系构建\01_指标体系设计模板与指标数据标准.py  (2.3s)  已输出： C:\Users\牧濑红莉栖\Desktop\商业数据分析\outputs\ch07_ch13_indicator_system
+[OK]   08_SQL语言基础与Mysql入门\01_SQL查询与pandas_SQLite迁移.py  (3.2s)  已输出： C:\Users\牧濑红莉栖\Desktop\商业数据分析\outputs\ch08_sql_sqlite_demo
+[OK]   09_用户标签与画像\01_银行信用卡客户画像.py  (6.0s)  已输出： C:\Users\牧濑红莉栖\Desktop\商业数据分析\outputs\ch09_bank_customer_profile
+[OK]   10_效应分解与预测\01_AirPassengers与信用卡消费额_效应分解预测.py  (3.0s)  已输出： C:\Users\牧濑红莉栖\Desktop\商业数据分析\outputs\ch10_effect_decomposition_forecast
+[OK]   13_指标体系管理\01_指标数据标准与维度管理.py  (2.2s)  已输出： C:\Users\牧濑红莉栖\Desktop\商业数据分析\outputs\ch13_indicator_management
+
+总计: 19，成功: 19，失败: 0
